@@ -2,7 +2,7 @@
 ```bash
 $ sudo bazel run tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
---output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.tflite \
+--output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite \
 --input_arrays=ImageTensor \
 --input_shape=1,1025,2049,3 \
 --inference_type=FLOAT \
@@ -10,4 +10,8 @@ $ sudo bazel run tflite_convert -- \
 --std_dev_values=127.5 \
 --mean_values=127.5 \
 --output_arrays=SemanticPredictions
+```
+
+```bash
+$ bazel run -c opt tensorflow/contrib/lite/tools/benchmark:benchmark_model -- --graph=`${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite`
 ```
