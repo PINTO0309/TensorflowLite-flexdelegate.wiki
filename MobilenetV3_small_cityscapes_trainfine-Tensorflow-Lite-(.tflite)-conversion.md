@@ -16,5 +16,5 @@ $ sudo bazel run tflite_convert -- \
 $ sudo bazel run \
 -c opt \
 tensorflow/lite/tools/benchmark:benchmark_model -- \
---graph=`${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite`
+--graph=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite
 ```
