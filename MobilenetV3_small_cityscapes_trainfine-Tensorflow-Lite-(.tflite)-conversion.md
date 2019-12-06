@@ -4,6 +4,8 @@
 
 **[[deeplab] Key aspp1_depthwise/BatchNorm/beta not found in checkpoint](https://github.com/tensorflow/models/issues/4531#issuecomment-523733083)**
 
+**https://spamgodisreal.blogspot.com/2019/12/re-tensorflowtensorflow-using_3.html**
+
 ```bash
 # See feature_extractor.network_map for supported model variants.
 # models/research/deeplab/core/feature_extractor.py
