@@ -2,6 +2,8 @@
 
 **[Android端末向けDeepLab用モデルのエクスポート](https://qiita.com/j_catfish/items/b5cc4406c686e6852e03)**  
 
+**[[deeplab] Key aspp1_depthwise/BatchNorm/beta not found in checkpoint](https://github.com/tensorflow/models/issues/4531#issuecomment-523733083)**
+
 ```bash
 # See feature_extractor.network_map for supported model variants.
 # models/research/deeplab/core/feature_extractor.py
