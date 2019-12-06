@@ -32,6 +32,27 @@ python deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\dee
 Not found: Key MobilenetV3/Conv/conv_quant/max not found in checkpoint
 ```
 
+
+
+```
+python deeplab/train.py \
+    --logtostderr \
+    --training_number_of_steps=3000 \
+    --train_split="train" \
+    --model_variant="mobilenet_v3_small_seg" \
+    --train_crop_size="513,513" \
+    --train_batch_size=1 \
+    --base_learning_rate=3e-5 \
+    --dataset="pascal_voc_seg" \
+    --initialize_last_layer \
+    --quantize_delay_step=0 \
+    --tf_initial_checkpoint=${PATH_TO_TRAINED_FLOAT_MODEL} \
+    --train_logdir=${PATH_TO_TRAIN_DIR} \
+    --dataset_dir=${PATH_TO_DATASET}
+```
+
+
+
 ```bash
 $ sudo bazel run tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
