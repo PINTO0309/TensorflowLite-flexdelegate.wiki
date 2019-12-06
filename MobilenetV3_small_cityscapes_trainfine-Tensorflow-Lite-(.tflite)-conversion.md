@@ -31,7 +31,7 @@ $ sudo bazel run tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
 --output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite \
 --input_arrays=ImageTensor \
---input_shape=1,1025,2049,3 \
+--input_shape=1,1024,2048,3 \
 --inference_type=FLOAT \
 --inference_input_type=QUANTIZED_UINT8 \
 --std_dev_values=127.5 \
@@ -45,7 +45,7 @@ tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
 --output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite \
 --input_arrays=ImageTensor \
---input_shape=1,1025,2049,3 \
+--input_shape=1,1024,2048,3 \
 --inference_type=FLOAT \
 --inference_input_type=QUANTIZED_UINT8 \
 --std_dev_values=127.5 \
