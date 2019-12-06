@@ -3,7 +3,7 @@
 **[Android端末向けDeepLab用モデルのエクスポート](https://qiita.com/j_catfish/items/b5cc4406c686e6852e03)**  
 
 ```bash
-python3 deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt  --quantize_delay_step=0 --export_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb
+python deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt  --quantize_delay_step=0 --export_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb
 ```
 
 ```bash
