@@ -37,7 +37,7 @@ Not found: Key MobilenetV3/Conv/conv_quant/max not found in checkpoint
 ```
 python deeplab/train.py \
     --logtostderr \
-    --training_number_of_steps=3000 \
+    --training_number_of_steps=30000 \
     --train_split="train" \
     --model_variant="mobilenet_v3_small_seg" \
     --train_crop_size="513,513" \
