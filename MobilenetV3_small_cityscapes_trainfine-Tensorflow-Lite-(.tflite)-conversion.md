@@ -32,16 +32,6 @@ python deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\dee
 Not found: Key MobilenetV3/Conv/conv_quant/max not found in checkpoint
 ```
 
-```
-python freeze_graph.py \
---input_graph=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\inference_graph.pbtxt \
---input_checkpoint=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt \
---output_graph=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb \
---output_node_names=SemanticPredictions \
---input_binary=False
-```
-
-
 ```bash
 $ sudo bazel run tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
