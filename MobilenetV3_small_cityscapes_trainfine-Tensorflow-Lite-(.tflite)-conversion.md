@@ -26,6 +26,8 @@ networks_map = {
 }
 
 python deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt  --quantize_delay_step=0 --export_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb --model_variant="mobilenet_v3_small_seg"
+
+Not found: Key MobilenetV3/Conv/conv_quant/max not found in checkpoint
 ```
 
 ```bash
