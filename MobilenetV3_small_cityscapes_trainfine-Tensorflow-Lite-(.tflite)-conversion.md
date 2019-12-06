@@ -36,7 +36,7 @@ Not found: Key MobilenetV3/Conv/conv_quant/max not found in checkpoint
 python freeze_graph.py \
 --input_graph=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\inference_graph.pbtxt \
 --input_checkpoint=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt \
---output_graph=checkpoint/deeplab_mnv3_small_cityscapes_trainfine.pb \
+--output_graph=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb \
 --output_node_names=SemanticPredictions \
 --input_binary=False
 ```
