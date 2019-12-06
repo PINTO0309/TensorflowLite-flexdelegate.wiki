@@ -4,6 +4,8 @@
 
 ```bash
 # See feature_extractor.network_map for supported model variants.
+# models/research/deeplab/core/feature_extractor.py
+
 python deeplab\export_model.py --checkpoint_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\model.ckpt  --quantize_delay_step=0 --export_path=C:\work\git\models\research\deeplab_mnv3_small_cityscapes_trainfine\deeplab_mnv3_small_cityscapes_trainfine.pb --model_variant="xception_65"
 ```
 
