@@ -6,6 +6,8 @@
 
 **https://spamgodisreal.blogspot.com/2019/12/re-tensorflowtensorflow-using_3.html**
 
+**[When you want to fine-tune DeepLab on other datasets, there are a few cases](https://github.com/tensorflow/models/issues/3730#issuecomment-380168917)**
+
 ```bash
 # See feature_extractor.network_map for supported model variants.
 # models/research/deeplab/core/feature_extractor.py
