@@ -41,11 +41,13 @@ python deeplab/train.py \
     --train_split="train" \
     --model_variant="mobilenet_v3_small_seg" \
     --train_crop_size="513,513" \
-    --train_batch_size=1 \
+    --train_batch_size=8 \
     --base_learning_rate=3e-5 \
     --dataset="pascal_voc_seg" \
     --initialize_last_layer \
     --quantize_delay_step=0 \
+    --save_interval_secs=300 \
+    --save_summaries_secs=300 \
     --tf_initial_checkpoint=${PATH_TO_TRAINED_FLOAT_MODEL} \
     --train_logdir=${PATH_TO_TRAIN_DIR} \
     --dataset_dir=${PATH_TO_DATASET}
