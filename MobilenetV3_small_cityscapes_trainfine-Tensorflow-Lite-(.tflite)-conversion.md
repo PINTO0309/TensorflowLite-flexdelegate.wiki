@@ -58,6 +58,7 @@ python deeplab/train.py \
 
 
 ```bash
+$ cd tensorflow/tensorflow/lite/python
 $ sudo bazel run tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
 --output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite \
@@ -71,7 +72,8 @@ $ sudo bazel run tflite_convert -- \
 ```
 
 ```bash
-sudo bazel run \
+$ cd tensorflow/tensorflow/lite/python
+$ sudo bazel run \
 tflite_convert -- \
 --graph_def_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/frozen_inference_graph.pb \
 --output_file=${HOME}/Downloads/deeplab_mnv3_small_cityscapes_trainfine_2019_11_15/deeplab_mnv3_small_cityscapes_trainfine/deeplab_mnv3_small_cityscapes_trainfine.tflite \
